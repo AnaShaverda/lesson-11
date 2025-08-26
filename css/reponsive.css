@@ -1,0 +1,25 @@
+@media screen and (max-width: 500px) {
+  .container {
+    flex-direction: column;
+    overflow: initial;
+  }
+  .blue-box {
+    width: 100%;
+    border-radius: 0px 0px 20px 20px;
+  }
+  .white-box {
+    width: 100%;
+  }
+  p {
+    color: white;
+  }
+  .hide {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  p {
+    color: yellow;
+  }
+}
